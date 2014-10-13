@@ -33,7 +33,7 @@ For the installation you need to download the software from the official reposit
 
 a. Download the software
 open a shell and execute:
-git clone https://github.com/gisab/gmp.git
+`git clone https://github.com/gisab/gmp.git`
 
 b. Configure
 - edit the file lib/config.ini and set into the section [dbif] the credential for accessing mysql db; the db, if not existing, will be generated at the first run.
