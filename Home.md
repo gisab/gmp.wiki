@@ -1,12 +1,14 @@
 Welcome to GMP wiki
 ===================
 
-GMP, also known as 'Get My Products' is a GPL free software which allows you to download and catalogue Copernicus Sentinels Imagery.
+GMP, also known as _Get My Products_, is a GPL free software which allows you to download and catalogue Copernicus Sentinels Imagery.
 
-For downloading and using the Copernicus Sentinels Imagery you need to be registered at https://scihub.esa.int.
+For downloading and using the Copernicus Sentinels Imagery you need to be registered at [SciHub](https://scihub.esa.int).
 
-The registration is free and implies you agree with the "TERMS AND CONDITIONS FOR THE USE AND DISTRIBUTION OF SENTINEL DATA" (https://sentinel.esa.int/documents/247904/690755/TC_Sentinel_Data_31072014.pdf).
+The registration is free and implies you agree with the [TERMS AND CONDITIONS FOR THE USE AND DISTRIBUTION OF SENTINEL DATA](https://sentinel.esa.int/documents/247904/690755/TC_Sentinel_Data_31072014.pdf).
 
+For the installation see the <Installation> guide.
+ 
 1. PRE REQUIREMENT
 ------------------
 
