@@ -1,5 +1,4 @@
 ## PRE REQUIREMENT
-------------------
 
 GMP is tested on linux like operative system and OS X.
 
@@ -10,9 +9,9 @@ GMP relies on some open source components which are reported here as pre-require
 - php
 
 Several solution exist and may be used for hosting GMP, like:
-- linux:   LAMP http://it.wikipedia.org/wiki/LAMP_(piattaforma)
-- OS X:    MAMP http://it.wikipedia.org/wiki/MAMP and http://www.mamp.info/en/
-- Windows: WAMP http://it.wikipedia.org/wiki/WAMP and http://www.wampserver.com/en/
+- linux:   [LAMP](http://it.wikipedia.org/wiki/LAMP_(piattaforma))
+- OS X:    [MAMP](http://www.mamp.info/en/)
+- Windows: [WAMP](http://www.wampserver.com/en/)
 
 For the python environment few packages sometimes not included in standard distribution may be needed:
 - argparse
@@ -20,13 +19,15 @@ For the python environment few packages sometimes not included in standard distr
 - MySQLdb
 
 To install the packages use the setuptools procedure:
-sudo easy_install argparse
-sudo easy_install lxml
-sudo easy_install MySQLdb
+
+`sudo easy_install argparse `
+
+`sudo easy_install lxml`
+
+`sudo easy_install MySQLdb`
 
 
 ## INSTALLATION
----------------
 
 For the installation you need to download the software from the official repository and configure it.
 
@@ -47,29 +48,30 @@ After the installation, at any time you may download the latest build of the sof
 git pull
 
 ## USE
-------
 
 a. Downloading imagery metadata
 For getting the metadata on the available imagery execute the plugin:
-cd lib
-python ./pluginDhus.py
+`cd lib`
+
+`python ./pluginDhus.py`
+
 and let the program tun till the end.
 At any time you can run this command again to get imagery updates from the scihub server
 
 b. Browsing the catalogue
 According to your local httpd configuration and the link you set up in the step 2c, you may access the catalogue with any bworser.
 For example, if you are using MAMP for OSX you can point your browser to:
-http://localhost:8888/gmp/
+[http://localhost:8888/gmp/](http://localhost:8888/gmp/)
 
 c. Adding a product in the download queue
 To add a product in the download queue you need to click the button QUEUE present into Product and Queue pages
 
 d. Download product in the queue
 To download the first product (based on queue request) in the queue you can simply run the on-shot command
-python ./downloader.py
+`python ./downloader.py`
 
 If you want to setup an automatic download daemon, you may use the download manager which run as a daemon and run an instance of the downloader for any available product
-python ./downloadManager.py
+`python ./downloadManager.py`
 
 e. Accessing the product from your local file system
 The downloaded imagery are stored according to the variable 'repository' set into the [downloader] section of the config.ini.
