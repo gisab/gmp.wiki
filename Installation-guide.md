@@ -32,18 +32,23 @@ To install the packages use the setuptools procedure:
 For the installation you need to download the software from the official repository and configure it.
 
 a. Download the software
-open a shell and execute:
+
+Open a shell and execute:
 `git clone https://github.com/gisab/gmp.git`
 
 b. Configure
+
 - edit the file lib/config.ini and set into the section [dbif] the credential for accessing mysql db; the db, if not existing, will be generated at the first run.
+
 - edit the file web/phpgen_settings.php and set into the function GetGlobalConnectionOptions the credential for accessing mysql db.
 
 c. Deploy
-- link the folder web under your httpd folder; for example if you are using MAMP for OSX launch the command:
-ln -s {path of}/gmp/web/ /Applications/MAMP/htdocs/gmp
+
+Link the folder web under your httpd folder; for example if you are using MAMP for OSX launch the command:
+`ln -s {path of}/gmp/web/ /Applications/MAMP/htdocs/gmp`
 
 d. Download latest patches
+
 After the installation, at any time you may download the latest build of the software by running the command:
 git pull
 
