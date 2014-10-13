@@ -31,31 +31,35 @@ To install the packages use the setuptools procedure:
 
 For the installation you need to download the software from the official repository and configure it.
 
-a. Download the software
+### Download the software
 
 Open a shell and execute:
+
 `git clone https://github.com/gisab/gmp.git`
 
-b. Configure
+### Configure
 
 - edit the file lib/config.ini and set into the section [dbif] the credential for accessing mysql db; the db, if not existing, will be generated at the first run.
 
 - edit the file web/phpgen_settings.php and set into the function GetGlobalConnectionOptions the credential for accessing mysql db.
 
-c. Deploy
+### Deploy
 
 Link the folder web under your httpd folder; for example if you are using MAMP for OSX launch the command:
+
 `ln -s {path of}/gmp/web/ /Applications/MAMP/htdocs/gmp`
 
-d. Download latest patches
+### Download latest patches
 
 After the installation, at any time you may download the latest build of the software by running the command:
-git pull
+
+`git pull`
 
 ## USE
 
-a. Downloading imagery metadata
+### Downloading imagery metadata
 For getting the metadata on the available imagery execute the plugin:
+
 `cd lib`
 
 `python ./pluginDhus.py`
@@ -63,20 +67,25 @@ For getting the metadata on the available imagery execute the plugin:
 and let the program tun till the end.
 At any time you can run this command again to get imagery updates from the scihub server
 
-b. Browsing the catalogue
-According to your local httpd configuration and the link you set up in the step 2c, you may access the catalogue with any bworser.
+### Browsing the catalogue
+
+According to your local httpd configuration and the link you set up in the step Installation/Deploy you may access the catalogue with any bworser.
 For example, if you are using MAMP for OSX you can point your browser to:
 [http://localhost:8888/gmp/](http://localhost:8888/gmp/)
 
-c. Adding a product in the download queue
+### Adding a product in the download queue
+
 To add a product in the download queue you need to click the button QUEUE present into Product and Queue pages
 
-d. Download product in the queue
+### Download product in the queue
+
 To download the first product (based on queue request) in the queue you can simply run the on-shot command
+
 `python ./downloader.py`
 
 If you want to setup an automatic download daemon, you may use the download manager which run as a daemon and run an instance of the downloader for any available product
 `python ./downloadManager.py`
 
-e. Accessing the product from your local file system
+### Accessing the product from your local file system
+
 The downloaded imagery are stored according to the variable 'repository' set into the [downloader] section of the config.ini.
