@@ -12,7 +12,7 @@ GMP relies on some open source components which are reported here as pre-require
 Several solution exist and may be used for hosting GMP, like:
 - linux:   [LAMP](http://it.wikipedia.org/wiki/LAMP_(piattaforma))
 - OS X:    [MAMP](http://www.mamp.info/en/)
-- Windows: [WAMP](http://www.wampserver.com/en/) and [wget](http://users.ugent.be/~bpuype/wget/)
+- Windows: [WAMP](http://www.wampserver.com/en/), [git](http://git-scm.com/download/win) and [wget](http://users.ugent.be/~bpuype/wget/)
 
 For the python environment few packages sometimes not included in standard distribution may be needed:
 - argparse
