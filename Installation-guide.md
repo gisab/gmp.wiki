@@ -24,7 +24,7 @@ To install the packages use the setuptools procedure:
 
 `sudo easy_install lxml`
 
-`sudo easy_install MySQLdb`
+`sudo easy_install MySQL-python`
 
 
 ## INSTALLATION
