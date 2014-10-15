@@ -42,6 +42,8 @@ Open a shell and execute:
 
 - edit the file lib/config.ini and set into the section [dbif] the credential for accessing mysql db; the db, if not existing, will be generated at the first run.
 
+- edit the file lib/config.ini and set into the section [pluginDhus] the credential username and password for accessing SciHub.
+
 - edit the file web/phpgen_settings.php and set into the function GetGlobalConnectionOptions the credential for accessing mysql db.
 
 ### Deploy
