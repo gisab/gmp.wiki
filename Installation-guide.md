@@ -7,11 +7,12 @@ GMP relies on some open source components which are reported here as pre-require
 - mysqld
 - python
 - php
+- wget or curl
 
 Several solution exist and may be used for hosting GMP, like:
 - linux:   [LAMP](http://it.wikipedia.org/wiki/LAMP_(piattaforma))
 - OS X:    [MAMP](http://www.mamp.info/en/)
-- Windows: [WAMP](http://www.wampserver.com/en/)
+- Windows: [WAMP](http://www.wampserver.com/en/) and [wget](http://users.ugent.be/~bpuype/wget/)
 
 For the python environment few packages sometimes not included in standard distribution may be needed:
 - argparse
@@ -48,6 +49,8 @@ Open a shell and execute:
 Link the folder web under your httpd folder; for example if you are using MAMP for OSX launch the command:
 
 `ln -s {path of}/gmp/web/ /Applications/MAMP/htdocs/gmp`
+
+On Windows installation you may simply copy the web folder under your httpd html root folder; if you are using WAMP refer to the WAMP documentation.
 
 ### Download latest patches
 
