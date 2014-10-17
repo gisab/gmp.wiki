@@ -20,6 +20,9 @@ On a fresh Windows installation you need the following components to be installe
 - [git](http://git-scm.com/download/win)
 - [wget](http://users.ugent.be/~bpuype/wget/)
 
+On a fresh OS X installation you need the following components to be installed:
+- [git](http://git-scm.com/download/mac)
+
 For the python environment few packages sometimes not included in standard distribution may be needed:
 - argparse
 - lxml
