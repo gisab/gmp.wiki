@@ -15,12 +15,14 @@ Several solution exist and may be used for hosting GMP, like:
 - Windows: [WAMP](http://www.wampserver.com/en/)
 
 On a fresh Windows installation you need the following components to be installed:
+- [WAMP](http://www.wampserver.com/en/)
 - [Python](http://www.python.it/download/)
 - [Python easy_install tool](https://pypi.python.org/pypi/setuptools#windows-simplified)
 - [git](http://git-scm.com/download/win)
 - [wget](http://users.ugent.be/~bpuype/wget/)
 
 On a fresh OS X installation you need the following components to be installed:
+- [MAMP](http://www.mamp.info/en/)
 - [git](http://git-scm.com/download/mac)
 
 For the python environment few packages sometimes not included in standard distribution may be needed:
