@@ -1,6 +1,5 @@
 # Product Catalogue
 ![GMP Screenshot Catalogue](https://raw.githubusercontent.com/gisab/gmp/master/web/images/GMP_Screenshoot_Catalogue.png)
-()
 
 # Product Statistics
 ![GMP Screenshot Statistic]
