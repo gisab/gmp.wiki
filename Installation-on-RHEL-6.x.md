@@ -76,4 +76,4 @@ and point the browser to [[http://localhost/gmp]].
 
 ### Monitor the execution
 
-All GMP executables stores the log in the folder `/usr/local/gmp/log/`. In case the partition is not sized for this, you can replace the physical folder with a symbolic link to another partition.
+All GMP executables store the log in the folder `/usr/local/gmp/log/`. In case the partition is not sized for this, you can replace the physical folder with a symbolic link to another partition.
