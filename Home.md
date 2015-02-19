@@ -7,7 +7,7 @@ For downloading and using the Copernicus Sentinels Imagery you need to be regist
 
 The registration is free and implies you agree with the [TERMS AND CONDITIONS FOR THE USE AND DISTRIBUTION OF SENTINEL DATA](https://sentinel.esa.int/documents/247904/690755/TC_Sentinel_Data_31072014.pdf).
 
-For the installation see the [[Installation guide]].
+For the installation see the [[Installation guidelines]].
 
 # Contacts
 
