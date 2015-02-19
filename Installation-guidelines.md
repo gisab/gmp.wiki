@@ -1,3 +1,6 @@
+This page presents general guidelines for a generic installation. In alternative you can follow the reference installation adapted for some operative systems:
+* [Installation-on-RHEL-6.x](../Installation-on-RHEL-6.x) based on yum.
+
 ## PRE REQUIREMENTS
 
 GMP is tested on linux like operative system and OS X.
