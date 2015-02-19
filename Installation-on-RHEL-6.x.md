@@ -44,7 +44,7 @@ For example, if you want to create the repository in `/data` folder, consider th
 update target set rep='/data' where type='oda';
 ```
 
-### Start the service
+### Start and Stop the service
 
 GMP is conceived to be run from system crond. The configuration file is stored in `/etc/cron.d/gmp-crond`.
 To **start** the service run the command:
@@ -63,3 +63,17 @@ To **check** the service status:
 ```
 gmp-service status
 ```
+
+### Open the GMP Interface
+
+GMP interface is accessible with any browser as it is based on PHP and Javascript pages rendered via apache.
+To see the interface, ensure apache is running with the commands:
+```
+service httpd status
+service httpd start
+```
+and point the browser to [[http://localhost/gmp]].
+
+### Monitor the execution
+
+All GMP executables stores the log in the folder `/usr/local/gmp/log/`. In case the partition is not sized for this, you can replace the physical folder with a symbolic link to another partition.
