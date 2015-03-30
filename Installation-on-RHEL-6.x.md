@@ -26,7 +26,7 @@ and follow the installation
 You need GMP to point to a DB; to set the connection properties, run the command ```gmp-configure```.
 You can re-run this command as needed. The user configured connection properties are cached in the file ```/usr/local/gmp/lib/configure.res```. If you want to reconfigure GMP run the command:
 ```
-gmp-configure -- reconfigure
+gmp-configure --reconfigure
 ```
 
 ### Set username and password for data download
