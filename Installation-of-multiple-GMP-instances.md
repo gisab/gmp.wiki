@@ -34,6 +34,13 @@ os-configuration/gmp-httpd.conf
 os-configuration/gmp-logrotated
 ```
 
+### Update prjfolder variable
+
+### Update File Handler in gmp-env
+
+### Deploy OS configuration
+
+
 ### Configure Database access
 Go in the lib folder and run the configure script:
 ```
