@@ -35,3 +35,9 @@ os-configuration/gmp-logrotated
 ```
 
 Configure Database access
+Go in the lib folder and run the configure script:
+```
+cd /usr/local/newgmp/lib
+./configure.py --reconfigure
+```
+and set the reference for the new db; the new db will be created at the first connection.
