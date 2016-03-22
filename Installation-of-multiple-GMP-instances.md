@@ -8,7 +8,6 @@ For example, let's consider the case to have a second instance installed in:
 /usr/local/newgmp/
 ```
 
-### First Step
 Once copied the new folder, the new directory shall be configured in the following files:
 ```
 bin/gmp-env
