@@ -1,4 +1,16 @@
-When a new product is detected it is inserted into the queue table:
+When a new product is detected it is inserted into the queue table according to the class libQueue.newItem():
+```
 status=NEW
 dwnstatus=N
 finstatus=NULL
+```
+
+The products in this category are managed by the libQueue.py script.
+The libQueue implement this workflow:
+
+| Status | Result|
+| --- | --- |
+|NEW -> HASMETALINK | The product metalink is downloaded and parsed; the url are imported into the `files` table|
+| HASMETALINK -> HASMETADATA | The product metadata are downloaded and stored on local file system|
+| HASMETADATA -> METADATAPARSED | The product metadata are parsed and stored into the DB|
+| METADATAPARSED-> CATALOGUED | The workflow is completed and product is tagged as catalogued|
