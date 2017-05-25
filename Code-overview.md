@@ -6,3 +6,4 @@ It make a web call to the ODA and discovery the new available products; as resul
 
 libQueue is invoked with the `--gop` argument (go parallel).
 For each product in the `status=NEW` condition, it start a new process with `libQueue --id PRODUCT_NAME.SAFE` argument.
+For each product, a workflow is implemented as specified in the page 
