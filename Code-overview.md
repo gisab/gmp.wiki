@@ -16,3 +16,5 @@ dbcron execute a set of queries on db to make the product workflow proceed.
 * ```update queue set pid=Null where pid is not null and LAST_UPDATE<(now() - INTERVAL 20 MINUTE);``` all the script execution is expected to be complete in few minutes; if after 20 minutes pid is stil not null, it is interpreted as a script crash or inconsistent db; the pid is therefore set to null to allow the product to restart the workflow.
 
 * ```update queue set status='NEW' where status='NOK' and pid is null and LAST_UPDATE<(now() - interval 1 hour);``` if the workflow raise any exception, the product status is flagged as ```NOK```; after 1 hour, the product status is reset to ```NEW``` to restart the workflow from beginning.
+
+* ```delete from files where LAST_UPDATE <(now() - INTERVAL 30 DAY);``` clean the files tables after 30 days.
