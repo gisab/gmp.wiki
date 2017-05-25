@@ -15,4 +15,12 @@ The libQueue implement this workflow:
 | HASMETADATA -> METADATAPARSED | The product metadata are parsed and stored into the DB|
 | METADATAPARSED-> CATALOGUED | The workflow is completed and product is tagged as catalogued|
 
-Once the product is catalogued, dbcron move the product in the download manager queue by setting dwnstatus='Q'
+Once the product is catalogued, dbcron move the product in the download manager queue by setting ```dwnstatus='Q'```.
+
+dnwstatus can have these values:
+| ```dwnstatus``` | meaning|
+| --- | --- |
+| N | New: the product is new and not yet available for download|
+| Q | Queued: the product is actively in the download manager queue|
+| C | Completed: the download has been completed.|
+| A | Aborted: product set for not be downloaded.|
