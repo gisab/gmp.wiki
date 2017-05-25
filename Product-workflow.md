@@ -14,3 +14,5 @@ The libQueue implement this workflow:
 | HASMETALINK -> HASMETADATA | The product metadata are downloaded and stored on local file system|
 | HASMETADATA -> METADATAPARSED | The product metadata are parsed and stored into the DB|
 | METADATAPARSED-> CATALOGUED | The workflow is completed and product is tagged as catalogued|
+
+Once the product is catalogued, dbcron move the product in the download manager queue by setting dwnstatus='Q'
