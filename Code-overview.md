@@ -18,3 +18,13 @@ dbcron execute a set of queries on db to make the product workflow proceed.
 * ```update queue set status='NEW' where status='NOK' and pid is null and LAST_UPDATE<(now() - interval 1 hour);``` if the workflow raise any exception, the product status is flagged as ```NOK```; after 1 hour, the product status is reset to ```NEW``` to restart the workflow from beginning.
 
 * ```delete from files where LAST_UPDATE <(now() - INTERVAL 30 DAY);``` clean the files tables after 30 days.
+
+# download manager
+
+# 9. finaliser
+
+Once a product download is completed, this script execute a post-download action.
+Typical post download actions are:
+- move the product to a new folder
+- notify the product availability via email
+- zip the product
