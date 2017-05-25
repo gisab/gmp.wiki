@@ -25,3 +25,6 @@ dnwstatus can have these values:
 | Q | Queued: the product is actively in the download manager queue|
 | C | Completed: the download has been completed.|
 | A | Aborted: product set for not be downloaded.|
+
+Once the product is downloaded (```dwnstatus=C```) it is passed to the finalised status which will make the transition:
+```finstatus=Null -> finstatus=OK or NOK ```
